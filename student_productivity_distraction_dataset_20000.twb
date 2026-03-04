@@ -1,0 +1,1366 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.26.0206.0336                               -->
+<workbook original-version='18.1' source-build='2025.3.3 (20253.26.0206.0336)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='student_productivity_distraction_dataset_20000' inline='true' name='federated.1uspe9g1va5qfr18mrnmx0xbnr4x' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='student_productivity_distraction_dataset_20000' name='textscan.0ei0rmp1ns6uwq1bkxjg61xkoozu'>
+            <connection class='textscan' directory='C:/Users/BolognaColonel/Downloads/datasets/Student Productivity &amp; Digital Distraction Dataset' filename='student_productivity_distraction_dataset_20000.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0ei0rmp1ns6uwq1bkxjg61xkoozu' name='student_productivity_distraction_dataset_20000.csv' table='[student_productivity_distraction_dataset_20000#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='student_id' ordinal='0' />
+            <column datatype='integer' name='age' ordinal='1' />
+            <column datatype='string' name='gender' ordinal='2' />
+            <column datatype='real' name='study_hours_per_day' ordinal='3' />
+            <column datatype='real' name='sleep_hours' ordinal='4' />
+            <column datatype='real' name='phone_usage_hours' ordinal='5' />
+            <column datatype='real' name='social_media_hours' ordinal='6' />
+            <column datatype='real' name='youtube_hours' ordinal='7' />
+            <column datatype='real' name='gaming_hours' ordinal='8' />
+            <column datatype='integer' name='breaks_per_day' ordinal='9' />
+            <column datatype='integer' name='coffee_intake_mg' ordinal='10' />
+            <column datatype='integer' name='exercise_minutes' ordinal='11' />
+            <column datatype='integer' name='assignments_completed' ordinal='12' />
+            <column datatype='real' name='attendance_percentage' ordinal='13' />
+            <column datatype='integer' name='stress_level' ordinal='14' />
+            <column datatype='integer' name='focus_score' ordinal='15' />
+            <column datatype='real' name='final_grade' ordinal='16' />
+            <column datatype='real' name='productivity_score' ordinal='17' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>student_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[student_id]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>student_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>age</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[age]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>age</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gender</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[gender]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>gender</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>study_hours_per_day</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[study_hours_per_day]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>study_hours_per_day</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sleep_hours</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[sleep_hours]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>sleep_hours</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>phone_usage_hours</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[phone_usage_hours]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>phone_usage_hours</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>social_media_hours</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[social_media_hours]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>social_media_hours</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>youtube_hours</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[youtube_hours]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>youtube_hours</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gaming_hours</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[gaming_hours]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>gaming_hours</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>breaks_per_day</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[breaks_per_day]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>breaks_per_day</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>coffee_intake_mg</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[coffee_intake_mg]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>coffee_intake_mg</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>exercise_minutes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[exercise_minutes]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>exercise_minutes</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>assignments_completed</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[assignments_completed]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>assignments_completed</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>attendance_percentage</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[attendance_percentage]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>attendance_percentage</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>stress_level</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[stress_level]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>stress_level</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>focus_score</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[focus_score]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>focus_score</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>final_grade</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[final_grade]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>final_grade</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>productivity_score</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[productivity_score]</local-name>
+            <parent-name>[student_productivity_distraction_dataset_20000.csv]</parent-name>
+            <remote-alias>productivity_score</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='student_productivity_distraction_dataset_20000.csv' datatype='table' name='[__tableau_internal_object_id__].[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]' role='measure' type='quantitative' />
+      <column caption='Age' datatype='integer' name='[age]' role='measure' type='quantitative' />
+      <column caption='Assignments Completed' datatype='integer' name='[assignments_completed]' role='measure' type='quantitative' />
+      <column caption='Attendance Percentage' datatype='real' name='[attendance_percentage]' role='measure' type='quantitative' />
+      <column caption='Breaks Per Day' datatype='integer' name='[breaks_per_day]' role='dimension' type='quantitative' />
+      <column caption='Coffee Intake Mg' datatype='integer' name='[coffee_intake_mg]' role='measure' type='quantitative' />
+      <column caption='Exercise Minutes' datatype='integer' name='[exercise_minutes]' role='measure' type='quantitative' />
+      <column caption='Final Grade' datatype='real' name='[final_grade]' role='measure' type='quantitative' />
+      <column caption='Focus Score' datatype='integer' name='[focus_score]' role='measure' type='quantitative' />
+      <column caption='Gaming Hours' datatype='real' name='[gaming_hours]' role='measure' type='quantitative' />
+      <column caption='Gender' datatype='string' name='[gender]' role='dimension' type='nominal' />
+      <column caption='Phone Usage Hours' datatype='real' name='[phone_usage_hours]' role='measure' type='quantitative' />
+      <column caption='Productivity Score' datatype='real' name='[productivity_score]' role='measure' type='quantitative' />
+      <column caption='Sleep Hours' datatype='real' name='[sleep_hours]' role='measure' type='quantitative' />
+      <column caption='Social Media Hours' datatype='real' name='[social_media_hours]' role='measure' type='quantitative' />
+      <column caption='Stress Level' datatype='integer' name='[stress_level]' role='measure' type='quantitative' />
+      <column caption='Student Id' datatype='integer' name='[student_id]' role='dimension' type='ordinal' />
+      <column caption='Study Hours Per Day' datatype='real' name='[study_hours_per_day]' role='dimension' type='quantitative' />
+      <column caption='Youtube Hours' datatype='real' name='[youtube_hours]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/BOLOGN~1/AppData/Local/Temp/TableauTemp/#TableauTemp_1d0n2kr1ydh72914yql361qdgejv.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/04/2026 08:47:39 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>student_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[student_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>student_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>20000</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>age</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>age</remote-alias>
+              <ordinal>1</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>13</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>gender</remote-alias>
+              <ordinal>2</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>study_hours_per_day</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[study_hours_per_day]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>study_hours_per_day</remote-alias>
+              <ordinal>3</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1862</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>sleep_hours</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[sleep_hours]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>sleep_hours</remote-alias>
+              <ordinal>4</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1346</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>phone_usage_hours</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[phone_usage_hours]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>phone_usage_hours</remote-alias>
+              <ordinal>5</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2111</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>social_media_hours</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[social_media_hours]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>social_media_hours</remote-alias>
+              <ordinal>6</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1587</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>youtube_hours</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[youtube_hours]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>youtube_hours</remote-alias>
+              <ordinal>7</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1091</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>gaming_hours</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[gaming_hours]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>gaming_hours</remote-alias>
+              <ordinal>8</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1120</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>breaks_per_day</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[breaks_per_day]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>breaks_per_day</remote-alias>
+              <ordinal>9</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>coffee_intake_mg</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[coffee_intake_mg]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>coffee_intake_mg</remote-alias>
+              <ordinal>10</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>890</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>exercise_minutes</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[exercise_minutes]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>exercise_minutes</remote-alias>
+              <ordinal>11</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>120</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>assignments_completed</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[assignments_completed]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>assignments_completed</remote-alias>
+              <ordinal>12</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>attendance_percentage</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[attendance_percentage]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>attendance_percentage</remote-alias>
+              <ordinal>13</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5536</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>stress_level</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[stress_level]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>stress_level</remote-alias>
+              <ordinal>14</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>focus_score</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[focus_score]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>focus_score</remote-alias>
+              <ordinal>15</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>70</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>final_grade</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[final_grade]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>final_grade</remote-alias>
+              <ordinal>16</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5573</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>productivity_score</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[productivity_score]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>productivity_score</remote-alias>
+              <ordinal>17</ordinal>
+              <family>student_productivity_distraction_dataset_20000.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5573</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='student_productivity_distraction_dataset_20000.csv' id='student_productivity_distraction_dataset_20000.csv_A7F18192D3DB4E458DF3771477254BBE'>
+            <properties context=''>
+              <relation connection='textscan.0ei0rmp1ns6uwq1bkxjg61xkoozu' name='student_productivity_distraction_dataset_20000.csv' table='[student_productivity_distraction_dataset_20000#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='student_id' ordinal='0' />
+                  <column datatype='integer' name='age' ordinal='1' />
+                  <column datatype='string' name='gender' ordinal='2' />
+                  <column datatype='real' name='study_hours_per_day' ordinal='3' />
+                  <column datatype='real' name='sleep_hours' ordinal='4' />
+                  <column datatype='real' name='phone_usage_hours' ordinal='5' />
+                  <column datatype='real' name='social_media_hours' ordinal='6' />
+                  <column datatype='real' name='youtube_hours' ordinal='7' />
+                  <column datatype='real' name='gaming_hours' ordinal='8' />
+                  <column datatype='integer' name='breaks_per_day' ordinal='9' />
+                  <column datatype='integer' name='coffee_intake_mg' ordinal='10' />
+                  <column datatype='integer' name='exercise_minutes' ordinal='11' />
+                  <column datatype='integer' name='assignments_completed' ordinal='12' />
+                  <column datatype='real' name='attendance_percentage' ordinal='13' />
+                  <column datatype='integer' name='stress_level' ordinal='14' />
+                  <column datatype='integer' name='focus_score' ordinal='15' />
+                  <column datatype='real' name='final_grade' ordinal='16' />
+                  <column datatype='real' name='productivity_score' ordinal='17' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Extreme Gamer'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Most Productive Top Gamer</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='student_productivity_distraction_dataset_20000' name='federated.1uspe9g1va5qfr18mrnmx0xbnr4x' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1uspe9g1va5qfr18mrnmx0xbnr4x'>
+            <column caption='Age' datatype='integer' name='[age]' role='measure' type='quantitative' />
+            <column caption='Attendance Percentage' datatype='real' name='[attendance_percentage]' role='measure' type='quantitative' />
+            <column caption='Gaming Hours' datatype='real' name='[gaming_hours]' role='measure' type='quantitative' />
+            <column-instance column='[student_id]' derivation='None' name='[none:student_id:ok]' pivot='key' type='ordinal' />
+            <column caption='Productivity Score' datatype='real' name='[productivity_score]' role='measure' type='quantitative' />
+            <column caption='Sleep Hours' datatype='real' name='[sleep_hours]' role='measure' type='quantitative' />
+            <column caption='Student Id' datatype='integer' name='[student_id]' role='dimension' type='ordinal' />
+            <column-instance column='[age]' derivation='Sum' name='[sum:age:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[attendance_percentage]' derivation='Sum' name='[sum:attendance_percentage:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[gaming_hours]' derivation='Sum' name='[sum:gaming_hours:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[productivity_score]' derivation='Sum' name='[sum:productivity_score:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[sleep_hours]' derivation='Sum' name='[sum:sleep_hours:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[sum:age:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[sum:attendance_percentage:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[sum:gaming_hours:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[sum:productivity_score:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[sum:sleep_hours:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[none:student_id:ok]'>
+            <groupfilter function='member' level='[none:student_id:ok]' member='5915' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[none:student_id:ok]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[sum:productivity_score:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[:Measure Names]</column>
+            <column>[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[none:student_id:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[Multiple Values]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[none:student_id:ok]</rows>
+        <cols>[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{5A4458F9-3129-48EA-B37F-BFD933A408B7}' />
+    </worksheet>
+    <worksheet name='Phone Ages'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Phone Usage By Age</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='student_productivity_distraction_dataset_20000' name='federated.1uspe9g1va5qfr18mrnmx0xbnr4x' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1uspe9g1va5qfr18mrnmx0xbnr4x'>
+            <column caption='Age' datatype='integer' name='[age]' role='measure' type='quantitative' />
+            <column-instance column='[phone_usage_hours]' derivation='Avg' name='[avg:phone_usage_hours:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[age]' derivation='None' name='[none:age:ok]' pivot='key' type='ordinal' />
+            <column caption='Phone Usage Hours' datatype='real' name='[phone_usage_hours]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[avg:phone_usage_hours:qk]' field-type='quantitative' max='6.7' min='6.0' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[avg:phone_usage_hours:qk]</rows>
+        <cols>[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[none:age:ok]</cols>
+      </table>
+      <simple-id uuid='{EFF5E51F-205D-445B-A3B1-808B618C929F}' />
+    </worksheet>
+    <worksheet name='Sleep Ages'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Highest Sleep Hours By Age</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='student_productivity_distraction_dataset_20000' name='federated.1uspe9g1va5qfr18mrnmx0xbnr4x' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1uspe9g1va5qfr18mrnmx0xbnr4x'>
+            <column caption='Age' datatype='integer' name='[age]' role='measure' type='quantitative' />
+            <column-instance column='[sleep_hours]' derivation='Avg' name='[avg:sleep_hours:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[age]' derivation='None' name='[none:age:ok]' pivot='key' type='ordinal' />
+            <column caption='Sleep Hours' datatype='real' name='[sleep_hours]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[avg:sleep_hours:qk]' field-type='quantitative' max='6.7' min='6.0' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[avg:sleep_hours:qk]</rows>
+        <cols>[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[none:age:ok]</cols>
+      </table>
+      <simple-id uuid='{587AAB4E-3587-4ECA-9F86-DCF63EA0AB2A}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size sizing-mode='automatic' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98598' id='3' name='Phone Ages' w='49658' x='342' y='701'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='98598' id='5' name='Sleep Ages' w='49658' x='50000' y='701'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='7' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98598' id='6' param='vert' type-v2='layout-flow' w='99316' x='342' y='701'>
+                <zone fixed-size='280' h='98598' id='3' is-fixed='true' name='Phone Ages' w='49658' x='342' y='701'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='98598' id='5' is-fixed='true' name='Sleep Ages' w='49658' x='50000' y='701'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{CD4B1072-0AFB-451C-9F07-D0A316C6840D}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 2'>
+      <style />
+      <size maxheight='860' maxwidth='650' minheight='560' minwidth='420' />
+      <zones />
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98140' id='3' param='vert' type-v2='layout-flow' w='97538' x='1231' y='930' />
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{8AE968C4-A749-4CA7-B37F-81F722247D1F}' />
+    </dashboard>
+    <dashboard name='Story 1' type='storyboard'>
+      <style />
+      <size maxheight='964' maxwidth='1016' minheight='964' minwidth='1016' />
+      <zones>
+        <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98340' id='1' param='vert' removable='false' type-v2='layout-flow' w='98426' x='787' y='830'>
+            <zone h='3423' id='3' type-v2='title' w='98426' x='787' y='830' />
+            <zone h='10477' id='4' is-fixed='true' paired-zone-id='5' removable='false' type-v2='flipboard-nav' w='98426' x='787' y='4253' />
+            <zone h='84440' id='5' paired-zone-id='4' removable='false' type-v2='flipboard' w='98426' x='787' y='14730'>
+              <flipboard active-id='1' nav-type='caption' show-nav-arrows='true'>
+                <story-points>
+                  <story-point captured-sheet='Dashboard 1' id='1' />
+                </story-points>
+              </flipboard>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid='{79E65331-14B9-4A3D-B2F7-004487E59409}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Phone Ages'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[none:Calculation_1154532465971200:qk]</field>
+            <field>[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[none:student_id:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{B92ADC10-DA01-40FD-9610-515AB3116453}' />
+    </window>
+    <window class='worksheet' name='Sleep Ages'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[none:age:qk]</field>
+            <field>[federated.1uspe9g1va5qfr18mrnmx0xbnr4x].[none:student_id:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{4E197975-FBF8-4CD8-AC35-5204F2F07E08}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Extreme Gamer'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{788E7EB2-8D2C-40CC-A8CE-6F525B0F4D31}' />
+    </window>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Phone Ages'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='Sleep Ages'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='3' />
+      <simple-id uuid='{927314D4-5AD3-430B-8977-16CAFF973981}' />
+    </window>
+    <window class='dashboard' name='Dashboard 2'>
+      <viewpoints />
+      <active id='-1' />
+      <simple-id uuid='{A017278B-0D8C-4256-82AC-C8A4A6C4FD88}' />
+    </window>
+    <window class='dashboard' name='Story 1'>
+      <viewpoints />
+      <active id='5' />
+      <simple-id uuid='{320239F1-8E44-4698-B6CD-29EC3ED67275}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Dashboard 2' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAACF0lEQVR4nO3TMQEAIAzAMIZ/z0MGRxMFfTq7uweCZmbu7wj4yQCkGYA0A5BmANIMQJoB
+      SDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0
+      A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMA
+      aQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5Bm
+      ANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYg
+      zQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIM
+      QJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCk
+      GYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoB
+      SDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0
+      A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSHtb
+      egWA0FAUAAAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='64' name='Extreme Gamer' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Phone Ages' width='192'>
+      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
+      YII=
+    </thumbnail>
+    <thumbnail height='192' name='Sleep Ages' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Story 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
